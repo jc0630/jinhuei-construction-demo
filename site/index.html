@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@200;300;400;500&family=Noto+Serif+TC:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=1797390369">
+<link rel="stylesheet" href="assets/css/style.css?v=1797391150">
 </head>
 <body>
 
@@ -42,8 +42,8 @@
 </header>
 
 <main>
-<!-- ===== Hero 輪播（Enfold：Easy Slider，自動輪播、淡入淡出） ===== -->
-<section class="hero">
+<!-- ===== Hero 輪播（Enfold：Easy Slider，自動輪播 + 左右箭頭） ===== -->
+<section class="hero" data-slider tabindex="0" aria-roledescription="輪播" aria-label="晉暉建設主視覺">
   <div class="hero-slides">
     <div class="hslide" style="background-image:url(assets/img/blog-2.jpg)"></div>
     <div class="hslide" style="background-image:url(assets/img/blog-5.jpg)"></div>
@@ -63,7 +63,13 @@
       <div class="hero-sub">才有放得下的心</div>
     </div>
   </div>
-  <div class="hero-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+  <button type="button" class="hero-nav prev" aria-label="上一張">&#8592;</button>
+  <button type="button" class="hero-nav next" aria-label="下一張">&#8594;</button>
+  <div class="hero-dots">
+    <button type="button" aria-label="第 1 張"></button>
+    <button type="button" aria-label="第 2 張"></button>
+    <button type="button" aria-label="第 3 張"></button>
+  </div>
 </section>
 
 <!-- ===== 品牌理念：1/2 + 1/2 欄位 ===== -->
@@ -162,6 +168,8 @@
     </div>
   </div>
 </section>
+
+<script src="assets/js/hero.js" defer></script>
 
 </main>
 

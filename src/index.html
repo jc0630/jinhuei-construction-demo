@@ -1,7 +1,7 @@
 <!-- TITLE:首頁|DESC:台南晉暉建設，從心蓋起的建築。耕耘在地30餘年，以「安心、寬心、靜心、放心、誠心」五心理念，站在購屋者的立場經營建築。 -->
 
-<!-- ===== Hero 輪播（Enfold：Easy Slider，自動輪播、淡入淡出） ===== -->
-<section class="hero">
+<!-- ===== Hero 輪播（Enfold：Easy Slider，自動輪播 + 左右箭頭） ===== -->
+<section class="hero" data-slider tabindex="0" aria-roledescription="輪播" aria-label="晉暉建設主視覺">
   <div class="hero-slides">
     <div class="hslide" style="background-image:url(assets/img/blog-2.jpg)"></div>
     <div class="hslide" style="background-image:url(assets/img/blog-5.jpg)"></div>
@@ -21,7 +21,13 @@
       <div class="hero-sub">才有放得下的心</div>
     </div>
   </div>
-  <div class="hero-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+  <button type="button" class="hero-nav prev" aria-label="上一張">&#8592;</button>
+  <button type="button" class="hero-nav next" aria-label="下一張">&#8594;</button>
+  <div class="hero-dots">
+    <button type="button" aria-label="第 1 張"></button>
+    <button type="button" aria-label="第 2 張"></button>
+    <button type="button" aria-label="第 3 張"></button>
+  </div>
 </section>
 
 <!-- ===== 品牌理念：1/2 + 1/2 欄位 ===== -->
@@ -120,3 +126,5 @@
     </div>
   </div>
 </section>
+
+<script src="assets/js/hero.js" defer></script>

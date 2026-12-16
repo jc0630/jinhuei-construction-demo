@@ -234,11 +234,11 @@ body{background-image:var(--pat-light);background-size:260px 260px;}
   background:var(--pure);border:1px solid var(--line);display:flex;flex-direction:column;
 }
 .xcard-hd{
-  background:var(--ink);color:#fff;padding:20px 24px;display:flex;align-items:baseline;gap:12px;
+  background:var(--ink);color:#fff;padding:0 24px;height:80px;box-sizing:border-box;
+  display:flex;align-items:center;gap:12px;flex-shrink:0;
 }
 .xcard-hd .roc{font-family:var(--serif);font-size:20px;letter-spacing:.12em;}
 .xcard-hd .ad{font-size:11px;letter-spacing:.24em;color:rgba(255,255,255,.66);}
-.xcard-hd .note{margin-left:auto;font-size:10.5px;letter-spacing:.12em;color:rgba(255,255,255,.88);}
 .xcard-bd{padding:8px 24px 20px;flex:1;}
 .xcase{padding:16px 0;border-bottom:1px solid var(--line);}
 .xcase:last-child{border-bottom:0;}

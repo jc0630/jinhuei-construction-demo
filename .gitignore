@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# 備份檔（開發過程自動產生）
+*.bak
+*.bak-*
+*.bak2-*
+*.bak3-*
+*.bak4-*
+*.bak5-*
+*.bak6-*
+*.bak7-*
+*.bak8-*
+src/*.html.bak*
+site/assets/css/*.bak*
+
+# 本機預覽
+.claude/

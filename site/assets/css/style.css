@@ -386,6 +386,14 @@ body{background-image:var(--pat-light);background-size:260px 260px;}
 }
 .hslide.is-active{opacity:1;transform:scale(1);}
 
+/* 遮罩：只在中央壓出可讀文字的柔光，邊緣保留照片彩度 */
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 62% 46% at 50% 50%, rgba(8,8,8,.58), rgba(8,8,8,0) 72%),
+    linear-gradient(180deg, rgba(8,8,8,.22), rgba(8,8,8,.06) 42%, rgba(8,8,8,.30));
+}
+
 /* JS 未就緒時仍顯示第一張 */
 .hero:not(.is-ready) .hslide:first-child,
 .hero:not(.is-ready) .hcap:first-child{opacity:1;}
@@ -438,7 +446,7 @@ body{background-image:var(--pat-light);background-size:260px 260px;}
   text-shadow:0 2px 34px rgba(0,0,0,.55);
 }
 .hero .eyebrow{color:#ddd;text-shadow:0 1px 16px rgba(0,0,0,.7);}
-.hero-sub{margin-top:26px;font-size:17px;letter-spacing:.5em;color:#fff;text-shadow:0 1px 22px rgba(0,0,0,.75);}
+.hero-sub{margin-top:26px;font-size:17px;letter-spacing:.5em;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.85),0 1px 26px rgba(0,0,0,.55);}
 .hero-sub span{display:inline-block;padding:0 2px;}
 
 /* 內頁標題帶 */

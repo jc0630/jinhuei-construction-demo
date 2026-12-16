@@ -236,7 +236,6 @@ body{background-image:var(--pat-light);background-size:260px 260px;}
 .xcard-hd{
   background:var(--ink);color:#fff;padding:20px 24px;display:flex;align-items:baseline;gap:12px;
 }
-.xtrack > li.hl .xcard-hd{background:var(--accent);}
 .xcard-hd .roc{font-family:var(--serif);font-size:20px;letter-spacing:.12em;}
 .xcard-hd .ad{font-size:11px;letter-spacing:.24em;color:rgba(255,255,255,.66);}
 .xcard-hd .note{margin-left:auto;font-size:10.5px;letter-spacing:.12em;color:rgba(255,255,255,.88);}
